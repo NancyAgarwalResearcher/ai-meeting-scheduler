@@ -1,0 +1,8 @@
+<h2 class="mb-3">Upcoming Events:</h2>
+<ul class="list-group">
+  {% for event in events %}
+  <li class="list-group-item">
+    <strong>{{ event.start }}:</strong> {{ event.summary }}
+  </li>
+  {% endfor %}
+</ul>
